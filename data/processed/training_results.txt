@@ -1,0 +1,46 @@
+Resultats d'entrainement
+=========================
+
+Modele : RandomForestClassifier
+Modele sauvegarde : C:\Users\tapha\Documents\Codex\2026-05-31\je-veux-cr-er-un-projet-2\mpu6050-led-ml-classifier\models\model.pkl
+Matrice de confusion : C:\Users\tapha\Documents\Codex\2026-05-31\je-veux-cr-er-un-projet-2\mpu6050-led-ml-classifier\data\processed\plots\confusion_matrix.png
+
+Accuracy : 0.987
+
+Repartition train :
+label
+arriere    45
+avant      45
+droite     45
+gauche     45
+plat       45
+
+Repartition test :
+label
+arriere    15
+avant      15
+droite     15
+gauche     15
+plat       15
+
+Classification report :
+              precision    recall  f1-score   support
+
+     arriere       1.00      1.00      1.00        15
+       avant       1.00      1.00      1.00        15
+      droite       1.00      1.00      1.00        15
+      gauche       1.00      0.93      0.97        15
+        plat       0.94      1.00      0.97        15
+
+    accuracy                           0.99        75
+   macro avg       0.99      0.99      0.99        75
+weighted avg       0.99      0.99      0.99        75
+
+
+Matrice de confusion :
+              pred_plat  pred_gauche  pred_droite  pred_avant  pred_arriere
+true_plat            15            0            0           0             0
+true_gauche           1           14            0           0             0
+true_droite           0            0           15           0             0
+true_avant            0            0            0          15             0
+true_arriere          0            0            0           0            15
